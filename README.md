@@ -115,7 +115,7 @@ Repository:
 ---
 # 🎯 Goal
 
-I’m looking for opportunities as a **Junior Full-Stack Engineer** where I can contribute to real products, collaborate with experienced engineers, and continuously improve my system design and engineering skills.
+I’m looking for opportunities as a **Software Engineering Intern** where I can contribute to real products, collaborate with experienced engineers, and continuously improve my system design and engineering skills.
 
 ---
 
