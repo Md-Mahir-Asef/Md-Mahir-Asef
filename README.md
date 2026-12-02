@@ -42,6 +42,33 @@ Vercel • Netlify • Railway • Render • Supabase
 
 Full-stack English learning platform for native Bangla speakers, used by **138 registered users**.
 
+**Tech:** Next.js • NextAuth • Prisma ORM • Tailwind CSS • TypeScript 
+
+* Co-founded and launched a free English Learning platform built for native Bangla speakers.
+* Grew Zero English to 138 registered users through a Facebook page and campus networks (Especially Dhaka Polytechnic Robotics Club) since launching on 15 October 2026 with no paid advertising.
+* Built learning-progress tracking and tracked mistakes to develop a personalised mistake bank quiz feature.
+* Built an admin and contributor CMS to manage 5000+ words, 430+ quiz questions with an approval workflow, and writing and news content.
+* Migrated schema changes into the production DB with zero downtime while safeguarding the database data.
+
+Repository:
+[https://github.com/Zero-English/zeroenglish](https://github.com/Zero-English/zeroenglish)
+
+Live Demo:
+[https://zeroenglish.org/](https://zeroenglish.org/)
+
+---
+
+### OpsDash
+
+Full-stack developer dashboard focused on monitoring application metrics, logs, and system health.
+
+**Tech:** React • Node.js • PostgreSQL • Docker
+
+Currently building a platform that helps developers **observe and manage operational data for their applications**, focusing on monitoring workflows, structured logging, and system visibility.
+
+Repository:
+[https://github.com/Md-Mahir-Asef/opsdash](https://github.com/Md-Mahir-Asef/opsdash)
+
 ---
 
 ### [Robobazar](https://robobazar.vercel.app/)
@@ -79,20 +106,6 @@ Repository:
 [https://github.com/Md-Mahir-Asef/kv-link-manager-browser-extension](https://github.com/Md-Mahir-Asef/kv-link-manager-browser-extension)
 
 ---
-
-### OpsDash (In Progress)
-
-Full-stack developer dashboard focused on monitoring application metrics, logs, and system health.
-
-**Tech:** React • Node.js • PostgreSQL • Docker
-
-Currently building a platform that helps developers **observe and manage operational data for their applications**, focusing on monitoring workflows, structured logging, and system visibility.
-
-Repository:
-[https://github.com/Md-Mahir-Asef/opsdash](https://github.com/Md-Mahir-Asef/opsdash)
-
----
-
 # 🎯 Goal
 
 I’m looking for opportunities as a **Junior Full-Stack Engineer** where I can contribute to real products, collaborate with experienced engineers, and continuously improve my system design and engineering skills.
