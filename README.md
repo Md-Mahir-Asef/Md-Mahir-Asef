@@ -1,6 +1,8 @@
 # 👋 Hi, I'm Md. Mahir Asef
 
-**TypeScript Full-Stack Developer** focused on building reliable web applications using **TypeScript, React, Node.js, Docker, Prisma ORM and PostgreSQL**.
+**Backend-focused full-stack software engineer** building web applications with **TypeScript, Next.js and Node.js**. 
+Co-built and shipped an ed-tech platform with a teammate, now used by 138 registered users, where I built REST APIs and NextAuth authentication. 
+Seeking a Software Engineering Internship where I can deliver real full-stack features. Available immediately for a 3–6-month internship (25-30 hours/week); open to Dhaka onsite roles. 
 
 I design and ship full-stack systems with clean architecture, secure APIs, and performant databases. My work focuses on **production-ready backend services paired with modern frontend interfaces.**
 
@@ -10,15 +12,15 @@ I design and ship full-stack systems with clean architecture, secure APIs, and p
 
 ### Languages
 
-TypeScript • JavaScript
+TypeScript • JavaScript • Python
 
 ### Frontend
 
-React • Next.js • Responsive UI Design • Mobile First Development • React Router DOM • Vite • Tailwind CSS • REST API Integration
+React • Next.js • Responsive UI Design • Mobile First Development • React Router DOM • Vite • Tailwind CSS • REST API Integration • HTML • CSS
 
 ### Backend
 
-Node.js • Express • REST API Design • Authentication (JWT) • Role-Based Access Control • Input Validation (Zod) • Server-Side Logging (Winston)
+Node.js • Express • REST API Design • Authentication (JWT) • Role-Based Access Control • Input Validation (Zod) • Server-Side Logging (Winston) • NextAuth • Unit Testing (Vitest)
 
 ### Databases
 
@@ -35,6 +37,12 @@ Vercel • Netlify • Railway • Render • Supabase
 ---
 
 # 🚀 Projects
+
+### [Zero English](https://zeroenglish.org/)
+
+Full-stack English learning platform for native Bangla speakers, used by **138 registered users**.
+
+---
 
 ### [Robobazar](https://robobazar.vercel.app/)
 
