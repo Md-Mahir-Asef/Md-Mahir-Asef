@@ -58,16 +58,23 @@ Live Demo:
 
 ---
 
-### OpsDash
+### [OpsDash](https://opsdash-app.vercel.app/)
 
-Full-stack developer dashboard focused on monitoring application metrics, logs, and system health.
+Full-stack Operations management system for small agencies with project management and progress tracking features.
 
 **Tech:** React • Node.js • PostgreSQL • Docker
 
-Currently building a platform that helps developers **observe and manage operational data for their applications**, focusing on monitoring workflows, structured logging, and system visibility.
+* Built a full-stack Operations Management System for small agencies using TypeScript, Node.js, Express.js, PostgreSQL, and Prisma ORM.
+* Used Clerk for authentication, user and organization management, and organisation-specific role-based access control.
+* Designed an append-only ActivityLog table to store all Activity Logs of Organisation Admin, Staff, and Clients.
+* Designed an organisation-scoped data model with 3 Prisma models (Project, Task, ActivityLog), and a one-to-many (Project to Task) relation, enforcing org ownership on every read/write.
+* Added operational tooling: Winston logging with daily-rotating files, request timing/status logs, standardised response envelopes, Swagger UI docs, and uptime/memory health endpoints. 
 
 Repository:
 [https://github.com/Md-Mahir-Asef/opsdash](https://github.com/Md-Mahir-Asef/opsdash)
+
+Live Demo:
+[https://opsdash-app.vercel.app/](https://opsdash-app.vercel.app/)
 
 ---
 
